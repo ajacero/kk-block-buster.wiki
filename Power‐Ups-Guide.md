@@ -1,0 +1,1 @@
+https://gist.githubusercontent.com/sid-kk-dev2/90510af0816e073f24d10ca52912586a/raw/3943f0a4dc630671bfaa62f1a46bcda47a9c13cb/wiki-powerup.md
